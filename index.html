@@ -1,1123 +1,355 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Prince Sales Team | Google Pay Business Jobs & Recruitment</title>
-
-  <meta name="description" content="Prince Sales Team recruitment portal. Explore field sales opportunities, eligibility, locations, application process and contact options.">
-
-  <meta name="keywords" content="Google Pay business job, field executive job, sales officer job, NetAmbit job, sales partner job, Moradabad jobs, field sales jobs, Prince Sales Team">
-
-  <meta name="robots" content="index, follow">
-
-  <link rel="canonical" href="https://princesalesteam.github.io/">
-
-  <meta property="og:title" content="Prince Sales Team | Career Opportunities">
-  <meta property="og:description" content="Explore field sales and team opportunities with Prince Sales Team.">
-  <meta property="og:url" content="https://princesalesteam.github.io/">
-  <meta property="og:type" content="website">
-
-  <style>
-    :root{
-      --primary:#0b57d0;
-      --primary-dark:#073b91;
-      --green:#16a34a;
-      --dark:#111827;
-      --gray:#6b7280;
-      --light:#f5f7fb;
-      --white:#ffffff;
-      --border:#e5e7eb;
-      --shadow:0 10px 30px rgba(0,0,0,.08);
-      --radius:18px;
-    }
-
-    *{
-      margin:0;
-      padding:0;
-      box-sizing:border-box;
-      scroll-behavior:smooth;
-    }
-
-    body{
-      font-family:Arial,Helvetica,sans-serif;
-      background:var(--light);
-      color:var(--dark);
-      line-height:1.6;
-    }
-
-    a{
-      text-decoration:none;
-      color:inherit;
-    }
-
-    img{
-      max-width:100%;
-    }
-
-    .container{
-      width:min(1120px,92%);
-      margin:auto;
-    }
-
-    /* NAVBAR */
-
-    nav{
-      position:sticky;
-      top:0;
-      z-index:999;
-      background:rgba(255,255,255,.96);
-      backdrop-filter:blur(10px);
-      border-bottom:1px solid var(--border);
-    }
-
-    .nav-inner{
-      min-height:68px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:20px;
-    }
-
-    .logo{
-      font-size:21px;
-      font-weight:800;
-      color:var(--primary);
-    }
-
-    .logo span{
-      color:var(--dark);
-    }
-
-    .nav-links{
-      display:flex;
-      gap:22px;
-      align-items:center;
-    }
-
-    .nav-links a{
-      font-size:14px;
-      font-weight:600;
-    }
-
-    .nav-links a:hover{
-      color:var(--primary);
-    }
-
-    .nav-btn{
-      background:var(--primary);
-      color:white!important;
-      padding:10px 16px;
-      border-radius:10px;
-    }
-
-    /* HERO */
-
-    .hero{
-      background:
-        radial-gradient(circle at top right,#dbeafe 0,#eef5ff 35%,#f8fbff 70%);
-      padding:75px 0 65px;
-    }
-
-    .hero-grid{
-      display:grid;
-      grid-template-columns:1.15fr .85fr;
-      gap:45px;
-      align-items:center;
-    }
-
-    .badge{
-      display:inline-block;
-      background:#dbeafe;
-      color:#174ea6;
-      padding:8px 14px;
-      border-radius:999px;
-      font-size:13px;
-      font-weight:700;
-      margin-bottom:18px;
-    }
-
-    .hero h1{
-      font-size:clamp(38px,5vw,62px);
-      line-height:1.08;
-      margin-bottom:20px;
-    }
-
-    .hero h1 span{
-      color:var(--primary);
-    }
-
-    .hero p{
-      color:var(--gray);
-      font-size:18px;
-      max-width:680px;
-      margin-bottom:28px;
-    }
-
-    .hero-buttons{
-      display:flex;
-      flex-wrap:wrap;
-      gap:12px;
-    }
-
-    .btn{
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      padding:13px 20px;
-      border-radius:12px;
-      font-weight:700;
-      border:1px solid transparent;
-      cursor:pointer;
-      transition:.2s;
-    }
-
-    .btn:hover{
-      transform:translateY(-2px);
-    }
-
-    .btn-primary{
-      background:var(--primary);
-      color:#fff;
-    }
-
-    .btn-green{
-      background:var(--green);
-      color:#fff;
-    }
-
-    .btn-outline{
-      border-color:var(--border);
-      background:#fff;
-    }
-
-    .hero-card{
-      background:#fff;
-      border-radius:24px;
-      padding:28px;
-      box-shadow:var(--shadow);
-      border:1px solid var(--border);
-    }
-
-    .hero-card h3{
-      margin-bottom:20px;
-      font-size:21px;
-    }
-
-    .quick-stat{
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:15px;
-      padding:15px 0;
-      border-bottom:1px solid var(--border);
-    }
-
-    .quick-stat:last-child{
-      border-bottom:0;
-    }
-
-    .quick-stat strong{
-      color:var(--primary);
-    }
-
-    /* SECTIONS */
-
-    section{
-      padding:70px 0;
-    }
-
-    .section-title{
-      text-align:center;
-      max-width:720px;
-      margin:0 auto 40px;
-    }
-
-    .section-title h2{
-      font-size:clamp(28px,4vw,40px);
-      margin-bottom:10px;
-    }
-
-    .section-title p{
-      color:var(--gray);
-    }
-
-    /* CARDS */
-
-    .grid{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:20px;
-    }
-
-    .card{
-      background:#fff;
-      padding:25px;
-      border:1px solid var(--border);
-      border-radius:var(--radius);
-      box-shadow:0 5px 20px rgba(0,0,0,.04);
-    }
-
-    .card-icon{
-      width:48px;
-      height:48px;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      background:#e8f0fe;
-      border-radius:14px;
-      font-size:23px;
-      margin-bottom:18px;
-    }
-
-    .card h3{
-      margin-bottom:8px;
-    }
-
-    .card p{
-      color:var(--gray);
-      font-size:15px;
-    }
-
-    /* OPPORTUNITY */
-
-    .opportunity{
-      background:#fff;
-    }
-
-    .job-card{
-      background:#fff;
-      border:1px solid var(--border);
-      border-radius:22px;
-      padding:28px;
-      box-shadow:var(--shadow);
-    }
-
-    .job-card h3{
-      font-size:23px;
-      margin-bottom:8px;
-    }
-
-    .salary{
-      font-size:24px;
-      color:var(--green);
-      font-weight:800;
-      margin:12px 0;
-    }
-
-    .job-list{
-      list-style:none;
-      margin:20px 0;
-    }
-
-    .job-list li{
-      margin:10px 0;
-    }
-
-    /* STEPS */
-
-    .steps{
-      counter-reset:step;
-    }
-
-    .step{
-      position:relative;
-      padding-left:65px;
-      margin-bottom:25px;
-    }
-
-    .step-number{
-      position:absolute;
-      left:0;
-      top:0;
-      width:45px;
-      height:45px;
-      border-radius:50%;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      background:var(--primary);
-      color:white;
-      font-weight:800;
-    }
-
-    .step h3{
-      margin-bottom:4px;
-    }
-
-    .step p{
-      color:var(--gray);
-    }
-
-    /* LOCATIONS */
-
-    .locations{
-      display:flex;
-      flex-wrap:wrap;
-      gap:10px;
-      justify-content:center;
-    }
-
-    .location{
-      background:#fff;
-      border:1px solid var(--border);
-      padding:11px 17px;
-      border-radius:999px;
-      font-weight:600;
-      font-size:14px;
-    }
-
-    /* REQUIREMENTS */
-
-    .requirements{
-      background:#111827;
-      color:#fff;
-    }
-
-    .requirements .section-title p{
-      color:#cbd5e1;
-    }
-
-    .requirement-card{
-      background:#1f2937;
-      border:1px solid #374151;
-      color:#fff;
-    }
-
-    .requirement-card p{
-      color:#d1d5db;
-    }
-
-    /* TRACKER */
-
-    .tracker-box{
-      max-width:850px;
-      margin:auto;
-      background:#fff;
-      border:1px solid var(--border);
-      border-radius:22px;
-      padding:28px;
-      box-shadow:var(--shadow);
-    }
-
-    .tracker-grid{
-      display:grid;
-      grid-template-columns:repeat(4,1fr);
-      gap:12px;
-      margin:20px 0;
-    }
-
-    .tracker-grid input{
-      width:100%;
-      padding:13px;
-      border:1px solid var(--border);
-      border-radius:10px;
-      outline:none;
-    }
-
-    .tracker-result{
-      background:#eff6ff;
-      padding:18px;
-      border-radius:14px;
-      text-align:center;
-      font-weight:700;
-    }
-
-    /* FORM */
-
-    .form-box{
-      max-width:760px;
-      margin:auto;
-      background:#fff;
-      padding:30px;
-      border-radius:22px;
-      box-shadow:var(--shadow);
-      border:1px solid var(--border);
-    }
-
-    .form-grid{
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:15px;
-    }
-
-    .form-group{
-      margin-bottom:15px;
-    }
-
-    .form-group.full{
-      grid-column:1/-1;
-    }
-
-    label{
-      display:block;
-      font-size:14px;
-      font-weight:700;
-      margin-bottom:6px;
-    }
-
-    input,select,textarea{
-      width:100%;
-      padding:13px 14px;
-      border:1px solid #d1d5db;
-      border-radius:10px;
-      font:inherit;
-      outline:none;
-    }
-
-    input:focus,select:focus,textarea:focus{
-      border-color:var(--primary);
-    }
-
-    textarea{
-      min-height:100px;
-      resize:vertical;
-    }
-
-    /* FAQ */
-
-    .faq{
-      max-width:850px;
-      margin:auto;
-    }
-
-    details{
-      background:#fff;
-      border:1px solid var(--border);
-      border-radius:13px;
-      margin-bottom:12px;
-      padding:18px 20px;
-    }
-
-    summary{
-      cursor:pointer;
-      font-weight:700;
-    }
-
-    details p{
-      color:var(--gray);
-      margin-top:12px;
-    }
-
-    /* CTA */
-
-    .cta{
-      background:linear-gradient(135deg,#0b57d0,#073b91);
-      color:#fff;
-      text-align:center;
-      border-radius:25px;
-      padding:55px 25px;
-    }
-
-    .cta h2{
-      font-size:clamp(28px,4vw,42px);
-      margin-bottom:12px;
-    }
-
-    .cta p{
-      color:#dbeafe;
-      max-width:650px;
-      margin:0 auto 25px;
-    }
-
-    /* FOOTER */
-
-    footer{
-      background:#0b1220;
-      color:#cbd5e1;
-      padding:45px 0 85px;
-    }
-
-    .footer-grid{
-      display:grid;
-      grid-template-columns:2fr 1fr 1fr;
-      gap:35px;
-    }
-
-    footer h3{
-      color:#fff;
-      margin-bottom:12px;
-    }
-
-    footer p,footer li{
-      font-size:14px;
-      color:#94a3b8;
-    }
-
-    footer ul{
-      list-style:none;
-    }
-
-    footer li{
-      margin:7px 0;
-    }
-
-    .copyright{
-      border-top:1px solid #263244;
-      margin-top:30px;
-      padding-top:20px;
-      font-size:13px;
-      text-align:center;
-    }
-
-    /* MOBILE BAR */
-
-    .mobile-bar{
-      display:none;
-      position:fixed;
-      left:0;
-      right:0;
-      bottom:0;
-      z-index:1000;
-      background:#fff;
-      border-top:1px solid var(--border);
-      padding:9px;
-      gap:8px;
-    }
-
-    .mobile-bar a{
-      flex:1;
-      text-align:center;
-      padding:12px 5px;
-      border-radius:10px;
-      font-size:13px;
-      font-weight:800;
-    }
-
-    .mobile-whatsapp{
-      background:#16a34a;
-      color:white;
-    }
-
-    .mobile-apply{
-      background:var(--primary);
-      color:white;
-    }
-
-    .note{
-      font-size:13px;
-      color:var(--gray);
-      margin-top:15px;
-    }
-
-    @media(max-width:850px){
-
-      .hero-grid{
-        grid-template-columns:1fr;
-      }
-
-      .grid{
-        grid-template-columns:1fr 1fr;
-      }
-
-      .footer-grid{
-        grid-template-columns:1fr 1fr;
-      }
-
-      .nav-links a:not(.nav-btn){
-        display:none;
-      }
-    }
-
-    @media(max-width:600px){
-
-      section{
-        padding:55px 0;
-      }
-
-      .hero{
-        padding:50px 0;
-      }
-
-      .hero h1{
-        font-size:39px;
-      }
-
-      .hero p{
-        font-size:16px;
-      }
-
-      .hero-buttons{
-        display:grid;
-        grid-template-columns:1fr;
-      }
-
-      .grid{
-        grid-template-columns:1fr;
-      }
-
-      .tracker-grid{
-        grid-template-columns:1fr 1fr;
-      }
-
-      .form-grid{
-        grid-template-columns:1fr;
-      }
-
-      .form-group.full{
-        grid-column:auto;
-      }
-
-      .footer-grid{
-        grid-template-columns:1fr;
-      }
-
-      .mobile-bar{
-        display:flex;
-      }
-
-      footer{
-        padding-bottom:90px;
-      }
-
-      .nav-inner{
-        min-height:60px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prince Sales Team | Recruitment, Training & YouTube</title>
+<meta name="description" content="Prince Sales Team recruitment information, team opportunities, learning videos, merchant onboarding, revisit and SoundPod guidance. Check current project terms before applying.">
+<meta property="og:title" content="Prince Sales Team | Recruitment & Learning Hub">
+<meta property="og:description" content="Explore team opportunities, watch learning videos and contact Prince Sales Team.">
+<meta property="og:url" content="https://princesalesteam.github.io/">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://princesalesteam.github.io/">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,Helvetica,sans-serif;line-height:1.6;background:#f6f8fb;color:#172033}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e8ebf0}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:13px 0}
+.logo{font-size:21px;font-weight:800}
+.navlinks{display:flex;gap:18px;font-size:14px;font-weight:700}
+.hero{background:linear-gradient(135deg,#111827,#26364f);color:#fff;padding:70px 0}
+.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin-bottom:18px}
+.hero p{font-size:18px;max-width:760px;color:#e6edf7}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0}
+.badge{padding:9px 13px;border:1px solid #ffffff35;border-radius:999px;background:#ffffff12}
+.btn{display:inline-block;padding:13px 18px;border-radius:10px;font-weight:800;margin:5px 6px 5px 0}
+.primary{background:#fff;color:#111827}
+.green{background:#159447;color:#fff}
+section{padding:55px 0}
+h2{font-size:32px;margin-bottom:12px}
+.sub{color:#5f6b7a;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid #e5e9ef;border-radius:16px;padding:22px;box-shadow:0 6px 20px #1720330a}
+.card h3{margin-bottom:8px}
+.rate{font-size:30px;font-weight:900;margin:8px 0}
+.small{font-size:13px;color:#657184}
+.highlight{border:2px solid #d8a928}
+.table-wrap{overflow-x:auto;background:#fff;border-radius:16px;border:1px solid #e5e9ef}
+table{width:100%;border-collapse:collapse;min-width:650px}
+th,td{text-align:left;padding:14px;border-bottom:1px solid #edf0f4}
+th{background:#f0f3f7}
+.notice{background:#fff8df;border-left:5px solid #d7a400;padding:16px;border-radius:10px;margin:18px 0}
+.ok{background:#eefaf2;border-left:5px solid #159447;padding:16px;border-radius:10px;margin:18px 0}
+.steps{counter-reset:step}
+.step{position:relative;padding:15px 15px 15px 50px;background:#fff;border:1px solid #e5e9ef;border-radius:12px;margin:10px 0}
+.step:before{counter-increment:step;content:counter(step);position:absolute;left:15px;top:13px;width:25px;height:25px;border-radius:50%;background:#172033;color:#fff;text-align:center;line-height:25px;font-weight:800}
+ul{padding-left:20px}
+li{margin:6px 0}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #ccd3dd;border-radius:9px;font:inherit}
+textarea{min-height:110px}
+footer{background:#111827;color:#cbd5e1;padding:35px 0;margin-top:20px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #ddd;padding:8px;display:flex;gap:8px;z-index:60}
+.bottom a{flex:1;text-align:center;padding:11px;border-radius:9px;font-weight:800}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:52px 0}.hero p{font-size:16px}section{padding:42px 0}body{padding-bottom:64px}}
+</style>
 </head>
 
 <body>
-
-<!-- NAVIGATION -->
-
 <nav>
-  <div class="container nav-inner">
-
-    <a href="#" class="logo">
-      Prince <span>Sales Team</span>
-    </a>
-
-    <div class="nav-links">
-      <a href="#jobs">Jobs</a>
-      <a href="#requirements">Requirements</a>
-      <a href="#process">Process</a>
-      <a href="#apply" class="nav-btn">Apply Now</a>
+  <div class="container nav">
+    <div class="logo">Prince Sales Team</div>
+    <div class="navlinks">
+      <a href="#commercials">Commercials</a>
+      <a href="#role">Role</a>
+      <a href="#quality">Quality</a>
+      <a href="#youtube">YouTube</a>
+      <a href="#apply">Apply</a>
     </div>
-
   </div>
 </nav>
 
-
-<!-- HERO -->
-
 <header class="hero">
-
-  <div class="container hero-grid">
-
-    <div>
-
-      <span class="badge">🚀 Recruitment • Sales • Growth</span>
-
-      <h1>
-        Build Your <span>Career</span><br>
-        With Prince Sales Team
-      </h1>
-
-      <p>
-        Explore field sales and team opportunities, understand the basic
-        requirements and apply directly through WhatsApp.
-      </p>
-
-      <div class="hero-buttons">
-
-        <a href="#apply" class="btn btn-primary">
-          📝 Apply Now
-        </a>
-
-        <a
-          href="https://wa.me/919528639486?text=Hello%20Prince%20Sales%20Team%2C%20I%20want%20to%20know%20about%20the%20job%20opportunity."
-          target="_blank"
-          class="btn btn-green">
-          💬 WhatsApp Us
-        </a>
-
-        <a href="#jobs" class="btn btn-outline">
-          View Opportunities
-        </a>
-
-      </div>
-
+  <div class="container">
+    <div class="badges">
+      <span class="badge">Partner Team Leader</span>
+      <span class="badge">Merchant Onboarding</span>
+      <span class="badge">Merchant Revisit</span>
+      <span class="badge">SoundPod</span>
     </div>
-
-
-    <div class="hero-card">
-
-      <h3>⚡ Opportunity Snapshot</h3>
-
-      <div class="quick-stat">
-        <span>Potential CTC</span>
-        <strong>₹15K–₹35K*</strong>
-      </div>
-
-      <div class="quick-stat">
-        <span>Education</span>
-        <strong>10th / Graduate*</strong>
-      </div>
-
-      <div class="quick-stat">
-        <span>Work Type</span>
-        <strong>Field Sales</strong>
-      </div>
-
-      <div class="quick-stat">
-        <span>Device</span>
-        <strong>Bike + Smartphone*</strong>
-      </div>
-
-      <div class="quick-stat">
-        <span>Application</span>
-        <strong>WhatsApp</strong>
-      </div>
-
-      <p class="note">
-        *Compensation, eligibility and requirements are subject to the
-        applicable project/company terms.
-      </p>
-
+    <h1>Build a Productive Sales Partner Team</h1>
+    <p>
+      Opportunity focused on merchant onboarding, merchant revisit, SoundPod activity
+      and team development. This page presents the commercial structure documented
+      in the work order provided for this website update.
+    </p>
+    <div style="margin-top:20px">
+      <a class="btn primary" href="#role">Explore Opportunities</a>
+      <a class="btn green" href="https://wa.me/919528639486?text=Hi%20Prince%2C%20I%20want%20to%20know%20about%20the%20team%20opportunity." target="_blank" rel="noopener">WhatsApp Enquiry</a>
+      <a class="btn primary" href="https://www.youtube.com/@princesalesteam?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
     </div>
-
   </div>
-
 </header>
 
+<section id="commercials">
+<div class="container">
+  <h2>Documented Commercial Terms</h2>
+  <p class="sub">Based on the latest work order supplied for this website update. The work order states these rates were applicable from 1 December 2025; any newer company circular/revised work order will supersede these figures.</p>
 
-<!-- OPPORTUNITIES -->
-
-<section id="jobs" class="opportunity">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>Current Opportunities</h2>
-
-      <p>
-        Choose the opportunity that matches your experience,
-        interest and eligibility.
-      </p>
-
-    </div>
-
-
-    <div class="grid">
-
-      <div class="job-card">
-
-        <div class="card-icon">💼</div>
-
-        <h3>Field Executive / Sales Officer</h3>
-
-        <p>
-          Field-based sales and merchant support opportunity.
-        </p>
-
-        <div class="salary">₹15,000–₹35,000*</div>
-
-        <ul class="job-list">
-          <li>✅ Field sales activity</li>
-          <li>✅ Merchant interaction</li>
-          <li>✅ Follow-up & support</li>
-          <li>✅ Performance-linked incentives*</li>
-          <li>✅ Multiple locations*</li>
-        </ul>
-
-        <a href="#apply" class="btn btn-primary">
-          Apply for Field Role
-        </a>
-
-      </div>
-
-
-      <div class="job-card">
-
-        <div class="card-icon">👥</div>
-
-        <h3>Sales Partner</h3>
-
-        <p>
-          Flexible sales opportunity for eligible candidates
-          according to the applicable project structure.
-        </p>
-
-        <div class="salary">Performance Based*</div>
-
-        <ul class="job-list">
-          <li>✅ Sales activity</li>
-          <li>✅ Merchant onboarding/support</li>
-          <li>✅ Follow-up opportunities</li>
-          <li>✅ Training/support*</li>
-          <li>✅ Performance-linked income*</li>
-        </ul>
-
-        <a href="#apply" class="btn btn-primary">
-          Enquire Now
-        </a>
-
-      </div>
-
-
-      <div class="job-card">
-
-        <div class="card-icon">📈</div>
-
-        <h3>Team Growth</h3>
-
-        <p>
-          For people interested in building and managing
-          a productive sales team.
-        </p>
-
-        <div class="salary">Growth Opportunity*</div>
-
-        <ul class="job-list">
-          <li>✅ Team coordination</li>
-          <li>✅ Daily activity tracking</li>
-          <li>✅ Coaching & support</li>
-          <li>✅ Reporting</li>
-          <li>✅ Target management*</li>
-        </ul>
-
-        <a href="#apply" class="btn btn-primary">
-          Discuss Opportunity
-        </a>
-
-      </div>
-
-    </div>
-
+  <div class="notice">
+    <strong>Important:</strong> These are task/output-based commercials, not a guaranteed monthly salary or guaranteed income.
+    Payment is subject to valid, completed and validated activity and the applicable company process.
   </div>
 
+  <div class="grid">
+    <div class="card">
+      <h3>Revisit — Inactive / Hipo Inactive</h3>
+      <div class="rate">₹45</div>
+      <p>Per valid inactive → active revisit.</p>
+      <p class="small">No payout if the merchant remains inactive.</p>
+    </div>
+
+    <div class="card">
+      <h3>Revisit — Active / Hipo Active</h3>
+      <div class="rate">₹35</div>
+      <p>Per valid active → active revisit.</p>
+      <p class="small">No payout if the merchant becomes/remains inactive.</p>
+    </div>
+
+    <div class="card">
+      <h3>Activated Onboarding</h3>
+      <div class="rate">₹35</div>
+      <p>Per valid and activated onboarding.</p>
+      <p class="small">No payout if the merchant remains inactive.</p>
+    </div>
+
+    <div class="card highlight">
+      <h3>Self Hiring</h3>
+      <div class="rate">₹1,500</div>
+      <p>For a qualifying <strong>Active Candidate</strong>.</p>
+      <p class="small">Candidate must join and, within 45 days from first task, deliver 50+ valid OB/RV/SP OR 20+ SoundPods.</p>
+    </div>
+
+    <div class="card">
+      <h3>SoundPod — Daily Slab</h3>
+      <div class="rate">Up to ₹60</div>
+      <p>1: ₹40 &nbsp; 2: ₹45 &nbsp; 3: ₹50 &nbsp; 4: ₹55 &nbsp; 5+: ₹60</p>
+      <p class="small">Payment-completed cases validated as per the applicable GPay report.</p>
+    </div>
+
+    <div class="card">
+      <h3>Minimum Team Activity</h3>
+      <div class="rate">4 Active SP</div>
+      <p>Minimum four active Sales Partners in 30 days to avoid partner-code deactivation under the documented policy.</p>
+    </div>
+  </div>
+
+  <div class="notice">
+    <strong>Special-city slab:</strong> The supplied work order separately lists Ludhiana, Patna, Prayagraj and Coimbatore.
+    For those cities, Hipo Inactive revisit is ₹70; other listed revisit/onboarding/self-hiring terms remain as specified in the work order.
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Activity</th><th>Other Cities</th><th>Special Cities*</th></tr></thead>
+      <tbody>
+        <tr><td>Revisit Hipo Inactive</td><td>₹45</td><td>₹70</td></tr>
+        <tr><td>Revisit Inactive</td><td>₹45</td><td>₹45</td></tr>
+        <tr><td>Revisit Active / Hipo Active</td><td>₹35</td><td>₹35</td></tr>
+        <tr><td>Valid & Activated Onboarding</td><td>₹35</td><td>₹35</td></tr>
+        <tr><td>Self Hiring — Active Candidate</td><td>₹1,500</td><td>₹1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small" style="margin-top:10px">*Special cities listed in the supplied work order: Ludhiana, Patna, Prayagraj and Coimbatore.</p>
+</div>
 </section>
 
+<section id="role">
+<div class="container">
+  <h2>What the Role Covers</h2>
+  <div class="grid">
+    <div class="card"><h3>Merchant Onboarding</h3><p>Genuine, eligible merchant onboarding within the assigned area and at the live merchant location.</p></div>
+    <div class="card"><h3>Merchant Revisit</h3><p>Complete the required revisit steps and capture valid merchant activity/feedback.</p></div>
+    <div class="card"><h3>SoundPod</h3><p>Support correct ordering, subscription/service information, mapping, payment profile and device functionality.</p></div>
+    <div class="card"><h3>Team Growth</h3><p>Source and develop Sales Partners and focus on productive, compliant activity.</p></div>
+    <div class="card"><h3>Self-Sourcing</h3><p>Self-sourcing follows the applicable SP/AP payout process; both Partner TL and SP/AP payout are subject to the documented terms.</p></div>
+    <div class="card"><h3>Quality First</h3><p>Valid activity matters. Incorrect, duplicate, fake or non-compliant activity can be rejected and may have serious consequences.</p></div>
+  </div>
+</div>
+</section>
 
-<!-- BENEFITS -->
+<section id="quality">
+<div class="container">
+  <h2>Quality & Compliance</h2>
+  <p class="sub">The work order makes compliance a core part of the assignment.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Onboarding Do's</h3>
+      <ul>
+        <li>Use genuine merchant details.</li>
+        <li>Work within the assigned city/area.</li>
+        <li>Onboard only at the live merchant location.</li>
+        <li>Use the original PAN-card picture as required.</li>
+        <li>Onboard valid business-category merchants.</li>
+        <li>Complete verification within the specified process/time.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Never Do</h3>
+      <ul>
+        <li>No fake merchants or fake ownership.</li>
+        <li>No duplicate/dual merchant onboarding.</li>
+        <li>No wrong commitments or misleading information.</li>
+        <li>No selfie instead of required store images.</li>
+        <li>No reuse of PAN/bank/mobile/email for multiple onboarding.</li>
+        <li>Do not request physical KYC documents or customer cash/rewards.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Revisit Requirements</h3>
+      <ul>
+        <li>Provision VPA / attach QRs.</li>
+        <li>Capture additional store photos.</li>
+        <li>Configure Merchant App as required.</li>
+        <li>Capture alternate payment options.</li>
+        <li>Take merchant feedback.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
 
 <section>
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>Why Join?</h2>
-
-      <p>
-        A structured approach can help you understand the
-        work, targets and growth process.
-      </p>
-
-    </div>
-
-
-    <div class="grid">
-
-      <div class="card">
-
-        <div class="card-icon">🎓</div>
-
-        <h3>Training & Support</h3>
-
-        <p>
-          Get guidance about the applicable work process,
-          reporting and field activities.
-        </p>
-
-      </div>
-
-
-      <div class="card">
-
-        <div class="card-icon">📊</div>
-
-        <h3>Performance Tracking</h3>
-
-        <p>
-          Track your daily activity and follow-ups to
-          maintain consistent productivity.
-        </p>
-
-      </div>
-
-
-      <div class="card">
-
-        <div class="card-icon">🚀</div>
-
-        <h3>Growth Focus</h3>
-
-        <p>
-          Build practical sales experience and develop
-          communication and team-management skills.
-        </p>
-
-      </div>
-
-    </div>
-
+<div class="container">
+  <h2>Recruitment Process</h2>
+  <div class="steps">
+    <div class="step"><strong>Enquiry:</strong> Candidate contacts the team through WhatsApp.</div>
+    <div class="step"><strong>Screening:</strong> Role, location, availability and requirements are discussed.</div>
+    <div class="step"><strong>Onboarding:</strong> Eligible candidates follow the applicable company process.</div>
+    <div class="step"><strong>First Task:</strong> Candidate starts valid activity.</div>
+    <div class="step"><strong>45-Day Productivity:</strong> Track the Active Candidate criteria for self-hiring eligibility.</div>
   </div>
-
+</div>
 </section>
 
-
-<!-- REQUIREMENTS -->
-
-<section id="requirements" class="requirements">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>Basic Requirements</h2>
-
-      <p>
-        Requirements can vary according to the role and
-        applicable project terms.
-      </p>
-
+<section id="youtube">
+<div class="container">
+  <h2>Learn with Prince Sales Team</h2>
+  <p class="sub">Watch practical updates, process explainers and learning videos on our YouTube channel. Always follow the latest official company instructions for live work.</p>
+  <div class="grid">
+    <div class="card highlight">
+      <h3>▶ Prince Sales Team YouTube</h3>
+      <p>Visit our channel for new videos, helpful explainers and team updates.</p>
+      <p style="margin-top:14px"><a class="btn green" href="https://www.youtube.com/@princesalesteam?sub_confirmation=1" target="_blank" rel="noopener">Subscribe to Channel</a></p>
+      <p class="small">Channel: @princesalesteam</p>
     </div>
-
-
-    <div class="grid">
-
-      <div class="card requirement-card">
-
-        <div class="card-icon">🎓</div>
-
-        <h3>Education</h3>
-
-        <p>
-          10th pass / Graduate candidates may be considered
-          according to the role.
-        </p>
-
-      </div>
-
-
-      <div class="card requirement-card">
-
-        <div class="card-icon">🏍️</div>
-
-        <h3>Mobility</h3>
-
-        <p>
-          Bike/two-wheeler may be required for field-based
-          positions.
-        </p>
-
-      </div>
-
-
-      <div class="card requirement-card">
-
-        <div class="card-icon">📱</div>
-
-        <h3>Smartphone</h3>
-
-        <p>
-          Smartphone and internet access may be required
-          for field applications and reporting.
-        </p>
-
-      </div>
-
-
-      <div class="card requirement-card">
-
-        <div class="card-icon">🗣️</div>
-
-        <h3>Communication</h3>
-
-        <p>
-          Basic communication and customer-handling skills
-          are useful for sales roles.
-        </p>
-
-      </div>
-
-
-      <div class="card requirement-card">
-
-        <div class="card-icon">⏱️</div>
-
-        <h3>Availability</h3>
-
-        <p>
-          Candidates should be able to complete the
-          responsibilities of the selected role.
-        </p>
-
-      </div>
-
-
-      <div class="card requirement-card">
-
-        <div class="card-icon">🤝</div>
-
-        <h3>Professionalism</h3>
-
-        <p>
-          Honest, compliant and quality-focused work is
-          expected.
-        </p>
-
-      </div>
-
+    <div class="card">
+      <h3>Watch All Videos</h3>
+      <p>Open the channel’s Videos tab to browse the available tutorials and updates.</p>
+      <p style="margin-top:14px"><a class="btn primary" href="https://www.youtube.com/@princesalesteam/videos" target="_blank" rel="noopener">Watch Videos</a></p>
     </div>
-
+    <div class="card">
+      <h3>Share with Your Team</h3>
+      <p>Share the channel with interested candidates and team members so they can learn about the work process.</p>
+      <p style="margin-top:14px"><a class="btn primary" href="https://wa.me/?text=Learn%20with%20Prince%20Sales%20Team%3A%20https%3A%2F%2Fwww.youtube.com%2F%40princesalesteam" target="_blank" rel="noopener">Share Channel</a></p>
+    </div>
   </div>
-
+</div>
 </section>
 
+<section id="team-growth">
+<div class="container">
+  <h2>Team Growth: Simple Daily Routine</h2>
+  <p class="sub">A practical structure to keep recruitment and follow-up organised. Adjust activity to your available time and current project requirements.</p>
+  <div class="grid">
+    <div class="card"><h3>1. Find & Connect</h3><p>Reach out to interested candidates, explain the role honestly and record their permission to follow up.</p></div>
+    <div class="card"><h3>2. Explain & Guide</h3><p>Discuss location, responsibilities, task-based commercials, eligibility and the official onboarding process before they decide.</p></div>
+    <div class="card"><h3>3. Support & Review</h3><p>Help onboarded partners understand approved processes, track valid activity and resolve questions through the proper channel.</p></div>
+  </div>
+</div>
+</section>
 
-<!-- LOCATIONS -->
+<section id="faq">
+<div class="container">
+  <h2>Frequently Asked Questions</h2>
+  <div class="grid">
+    <div class="card"><h3>Is this a fixed-salary job?</h3><p>No fixed salary or guaranteed income is promised on this page. The opportunity is task/output based and subject to current written project terms.</p></div>
+    <div class="card"><h3>How do I apply?</h3><p>Submit the enquiry form below. The team can explain the current role, location availability and next steps.</p></div>
+    <div class="card"><h3>Is this the official Google website?</h3><p>No. This is an independent team information and enquiry page, not an official Google website.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="apply">
+<div class="container">
+  <h2>Join / Enquiry Form</h2>
+  <p class="sub">Submit your details and the team can contact you on WhatsApp.</p>
+  <div class="card">
+    <form onsubmit="sendWhatsApp(event)">
+      <input id="name" required placeholder="Full Name">
+      <input id="mobile" required inputmode="tel" placeholder="Mobile Number">
+      <input id="city" required placeholder="City / Location">
+      <select id="interest" required>
+        <option value="">Select Interest</option>
+        <option>Sales Partner</option>
+        <option>Partner Team Leader</option>
+        <option>Merchant Onboarding</option>
+        <option>Merchant Revisit</option>
+        <option>SoundPod</option>
+      </select>
+      <textarea id="message" placeholder="Anything you want to ask?"></textarea>
+      <button class="btn green" type="submit">Send Enquiry on WhatsApp</button>
+    </form>
+  </div>
+</div>
+</section>
 
 <section>
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>Hiring Locations</h2>
-
-      <p>
-        Availability can change by project and vacancy.
-        Confirm the current opening before applying.
-      </p>
-
-    </div>
-
-
-    <div class="locations">
-
-      <span class="location">📍 Moradabad</span>
-      <span class="location">📍 Chandausi</span>
-      <span class="location">📍 PakWada</span>
-      <span class="location">📍 Amroha</span>
-      <span class="location">📍 Sambhal</span>
-      <span class="location">📍 Rampur</span>
-      <span class="location">📍 Kashipur</span>
-      <span class="location">📍 Nearby Areas</span>
-      <span class="location">📍 Other Locations*</span>
-
-    </div>
-
+<div class="container">
+  <div class="ok">
+    <strong>Transparency:</strong> This website is an independent recruitment/information page for the team opportunity described here.
+    It is not the official Google website unless separately authorized. Commercials, eligibility, territories, processes and payouts can change under company communications.
+    Always verify the latest applicable work order/circular before making a decision.
   </div>
-
+</div>
 </section>
 
+<footer>
+<div class="container">
+  <h3>Prince Sales Team</h3>
+  <p>Recruitment Information • Learning Videos • Team Support</p>
+  <p style="margin-top:8px"><a href="https://www.youtube.com/@princesalesteam" target="_blank" rel="noopener">YouTube: @princesalesteam</a></p>
+  <p style="margin-top:10px">For enquiry: WhatsApp 9528639486</p>
+  <p class="small" style="margin-top:15px">Commercial information on this page is based on the work order supplied for the website update and is subject to the latest applicable company terms.</p>
+</div>
+</footer>
 
-<!-- PROCESS -->
+<div class="bottom">
+  <a class="green" href="https://wa.me/919528639486?text=Hi%20Prince%2C%20I%20want%20to%20apply%20or%20know%20about%20the%20opportunity." target="_blank">WhatsApp</a>
+  <a style="background:#172033;color:#fff" href="https://www.youtube.com/@princesalesteam" target="_blank" rel="noopener">YouTube</a>
+</div>
 
-<section id="process" class="opportunity">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>How Recruitment Works</h2>
-
-      <p>
-        Simple steps from enquiry to joining, subject to
-        eligibility and applicable co
+<script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value.trim();
+  const mobile=document.getElementById('mobile').value.trim();
+  const city=document.getElementById('city').value.trim();
+  const interest=document.getElementById('interest').value;
+  const message=document.getElementById('message').value.trim();
+  const text =
+`New Website Enquiry
+Name: ${name}
+Mobile: ${mobile}
+City: ${city}
+Interest: ${interest}
+Message: ${message || 'N/A'}`;
+  window.open('https://wa.me/919528639486?text='+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
+</html>
